@@ -2,8 +2,8 @@
 # Installs the application on a fresh Amazon Linux 2023 instance: the host
 # software, then composer install (Drupal core, contrib, Drush and the browser
 # libraries) from the composer.json in this folder, then the custom modules and
-# themes in repos.tsv. Nothing more: no database, no files, no web server
-# configuration. Run as root, or from EC2 user data. Safe to run again.
+# themes in repos.tsv. Creates the local Drupal database and serves the site
+# with Apache. Run as root, or from EC2 user data.
 #
 # This folder holds, beside the scripts, what composer install reads:
 # composer.json, composer.lock, libraries.lock.json, robots-additions.txt,
@@ -14,9 +14,10 @@
 # APP_BOOTSTRAP_REF (default main), from the folder APP_BOOTSTRAP_PATH (default
 # the repository's top folder); APP_GITHUB_TOKEN for a private repository.
 #
-# Usage: sudo bash bootstrap.sh [--project-dir DIR]
+# Usage: sudo bash bootstrap.sh [--project-dir DIR] [--build-only]
 #   --project-dir   where the application goes (default /var/www/akp); also
 #                   APP_PROJECT_DIR, which suits user data.
+#   --build-only    stop after building the code, e.g. before a manual restore.
 
 set -Eeuo pipefail
 if [[ $EUID != 0 ]]; then
@@ -89,6 +90,7 @@ bootstrap_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
 . "$bootstrap_dir/lib/common.sh"
 
 project_dir="${APP_PROJECT_DIR:-/var/www/akp}"
+build_only=false
 while (( $# )); do
   case "$1" in
     --project-dir)
@@ -96,6 +98,7 @@ while (( $# )); do
       project_dir="$2"
       shift
       ;;
+    --build-only) build_only=true ;;
     -h|--help) sed -n '2,/^$/p' "${BASH_SOURCE[0]}"; exit 0 ;;
     *) fail "Unknown option $1. Run with --help for usage." ;;
   esac
@@ -130,4 +133,8 @@ as_owner COMPOSER_BIN=/usr/local/bin/composer bash "$bootstrap_dir/build-app.sh"
 
 log 'Cloning the custom modules and themes.'
 as_owner bash "$bootstrap_dir/clone-repos.sh" "$project_dir"
-printf '\nThe application is installed in %s.\n' "$project_dir"
+if "$build_only"; then
+  printf '\nApplication files are ready in %s.\n' "$project_dir"
+else
+  bash "$bootstrap_dir/install-site.sh" "$project_dir"
+fi

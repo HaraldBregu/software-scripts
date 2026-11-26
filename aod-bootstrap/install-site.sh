@@ -127,21 +127,6 @@ log 'Configuring Apache.'
   fi
 } > /etc/httpd/conf.d/akp.conf
 httpd -t
-systemctl enable --now httpd
-systemctl reload httpd
-
-if (( ${#domains[@]} )) && [[ -n "$email" ]]; then
-  log "Requesting a certificate for ${domains[*]}."
-  certbot_args=(--apache --non-interactive --agree-tos --redirect -m "$email")
-  for domain in "${domains[@]}"; do
-    certbot_args+=(-d "$domain")
-  done
-  if certbot "${certbot_args[@]}"; then
-    systemctl enable --now certbot-renew.timer
-  else
-    warn "No certificate yet: point the domain's DNS at this instance and open port 80, then run: certbot ${certbot_args[*]}"
-  fi
-fi
 
 if [[ -n "$bundle" ]]; then
   bash "$bootstrap_dir/restore-data.sh" "$root" "$bundle"
@@ -153,7 +138,7 @@ installed=false
 table_count="$(mariadb -N -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema = '$DB_NAME'")"
 if (( table_count == 0 )); then
   log 'Installing Drupal.'
-  install_args=(site:install standard --yes --account-name=admin "--account-pass=$ADMIN_PASSWORD")
+  install_args=(site:install standard --yes --quiet --account-name=admin "--account-pass=$ADMIN_PASSWORD")
   [[ -z "$email" ]] || install_args+=("--account-mail=$email" "--site-mail=$email")
   drush_as_apache "$root" "${install_args[@]}"
   installed=true
@@ -164,6 +149,24 @@ fi
 drush_as_apache "$root" cache:rebuild
 [[ "$(drush_as_apache "$root" status --field=bootstrap)" == Successful ]] ||
   fail 'Drupal does not start; see the Apache and PHP-FPM error logs.'
+
+systemctl enable --now httpd
+systemctl reload httpd
+
+scheme=http
+if (( ${#domains[@]} )) && [[ -n "$email" ]]; then
+  log "Requesting a certificate for ${domains[*]}."
+  certbot_args=(--apache --non-interactive --agree-tos --redirect -m "$email")
+  for domain in "${domains[@]}"; do
+    certbot_args+=(-d "$domain")
+  done
+  if certbot "${certbot_args[@]}"; then
+    scheme=https
+    systemctl enable --now certbot-renew.timer
+  else
+    warn "No certificate yet: point the domain's DNS at this instance and open port 80, then run: certbot ${certbot_args[*]}"
+  fi
+fi
 
 if [[ -n "$backup_url" ]]; then
   log 'Setting up the hourly backup to S3.'
@@ -189,19 +192,35 @@ ROTATE
     fail "The first backup failed: the instance role needs s3:PutObject on $backup_url/*."
 fi
 
-# The instance's public address, from the EC2 metadata service.
+# Prefer the public EC2 DNS name. IMDS can be disabled or the instance private.
 public_address() {
-  local token
-  token="$(curl -fsS -m 2 -X PUT -H 'X-aws-ec2-metadata-token-ttl-seconds: 60' \
-    http://169.254.169.254/latest/api/token)" &&
-    curl -fsS -m 2 -H "X-aws-ec2-metadata-token: $token" \
-      http://169.254.169.254/latest/meta-data/public-ipv4 ||
-    hostname -f
+  local metadata=http://169.254.169.254/latest token key address
+  local -a request=(curl --noproxy '*' -fs --max-time 2)
+  if token="$("${request[@]}" -X PUT -H 'X-aws-ec2-metadata-token-ttl-seconds: 60' "$metadata/api/token")"; then
+    for key in public-hostname public-ipv4; do
+      if address="$("${request[@]}" -H "X-aws-ec2-metadata-token: $token" "$metadata/meta-data/$key")" &&
+        [[ -n "$address" ]]; then
+        printf '%s\n' "$address"
+        return
+      fi
+    done
+  fi
+  warn 'Public EC2 address unavailable from instance metadata. Using the local hostname.'
+  hostname -f
 }
-printf '\nThe site is running at https://%s/\n' "${domains[0]:-$(public_address)}"
+address="${domains[0]:-$(public_address)}"
+port=80
+[[ "$scheme" == http ]] || port=443
+url="$scheme://$address/"
+# Exercise Apache and PHP-FPM using the browser hostname, even on a private subnet.
+status="$(curl --noproxy '*' --silent --show-error --output /dev/null --write-out '%{http_code}' \
+  --max-time 30 --resolve "$address:$port:127.0.0.1" "$url")"
+[[ "$status" == 2?? || "$status" == 3?? ]] ||
+  fail "Apache returned HTTP $status for $url. Check the Apache and PHP-FPM logs."
+printf '\nThe site is running at %s\n' "$url"
 if "$installed"; then
   printf 'Log in as admin; the password is ADMIN_PASSWORD in %s.\n' "$secrets"
 else
-  printf 'The accounts and passwords are those of the restored database.\n'
+  printf 'The existing Drupal accounts and passwords were kept.\n'
 fi
 [[ -z "$backup_url" ]] || printf 'Backups go to %s every hour; the log is /var/log/app-backup.log.\n' "$backup_url"
