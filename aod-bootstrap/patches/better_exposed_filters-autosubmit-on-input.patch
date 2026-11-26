@@ -1,0 +1,19 @@
+--- a/js/auto_submit.js	2026-11-23 11:16:45.441981682 +0000
++++ b/js/auto_submit.js	2026-11-23 11:16:45.461981830 +0000
+@@ -145,9 +145,13 @@
+               ? dateInputChangeDebounce(e)
+               : triggerSubmit(e);
+           })
+-          // On keyup, wait for a specified number of milliseconds before
+-          // triggering autosubmit. Each new keyup event resets the timer.
+-          .on('keyup', Drupal.debounce(triggerSubmit, autoSubmitDelay, false));
++          // On input in a text field, wait for a specified number of
++          // milliseconds before triggering autosubmit. Each new input event
++          // resets the timer. Input, not keyup: a paste, autofill or a
++          // script changes the value without a key, and keys that change
++          // nothing (arrows, Shift) send no input. Text fields only: a
++          // select or checkbox also fires input, and its change submits.
++          .on('input', 'input:text, textarea', Drupal.debounce(triggerSubmit, autoSubmitDelay, false));
+       });
+ 
+       /**

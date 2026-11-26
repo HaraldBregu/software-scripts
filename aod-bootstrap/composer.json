@@ -1,0 +1,675 @@
+{
+    "name": "root/rris.biopama.org",
+    "type": "project",
+    "require": {
+        "composer/installers": "^1.9",
+        "cweagans/composer-patches": "^1.7",
+        "drupal/address": "^2.0",
+        "drupal/addtoany": "^2.0",
+        "drupal/admin_toolbar": "^3.3",
+        "drupal/advagg": "^6.0@alpha",
+        "drupal/allowed_formats": "^3.0",
+        "drupal/antibot": "^2.0",
+        "drupal/auto_entitylabel": "^3.4",
+        "drupal/avatars": "^1.0",
+        "drupal/backup_migrate": "^5.0",
+        "drupal/better_exposed_filters": "^7.0",
+        "drupal/blazy": "^3.0",
+        "drupal/bootstrap": "^3.40",
+        "drupal/bootstrap_barrio": "^5.5",
+        "drupal/calendar_view": "^2.1",
+        "drupal/captcha": "^2.0.12",
+        "drupal/cas": "^2.3",
+        "drupal/cas_account_link": "^2.0@alpha",
+        "drupal/cheeseburger_menu": "^5.0@RC",
+        "drupal/chosen": "^5.0",
+        "drupal/color_field": "^3.0",
+        "drupal/conditional_fields": "^4.0@alpha",
+        "drupal/config_split": "^2.0",
+        "drupal/config_update": "^2.0@alpha",
+        "drupal/core-composer-scaffold": "^10.6",
+        "drupal/core-project-message": "^10.6",
+        "drupal/core-recommended": "^10.6",
+        "drupal/countries_info": "^2.0",
+        "drupal/csv_serialization": "^4",
+        "drupal/ctools": "^4.0",
+        "drupal/devel": "^5.5",
+        "drupal/devel_entity_updates": "^5.0",
+        "drupal/dropzonejs": "^2.0",
+        "drupal/ds": "^3.5",
+        "drupal/embed": "^1.3",
+        "drupal/entity_browser": "^2.6",
+        "drupal/entity_clone": "^2.0@beta",
+        "drupal/entity_embed": "^1.0",
+        "drupal/entity_redirect": "^2.0",
+        "drupal/entity_reference_revisions": "^1.5",
+        "drupal/entity_share": "^3.1",
+        "drupal/entity_share_cron": "^3.0",
+        "drupal/entity_share_websub": "^1.1",
+        "drupal/entity_usage": "^2.0@beta",
+        "drupal/epp": "^1.0",
+        "drupal/eu_cookie_compliance": "^1.8",
+        "drupal/fac": "^2.0",
+        "drupal/facets": "^3.0",
+        "drupal/features": "^3.12",
+        "drupal/feeds": "^3.0@alpha",
+        "drupal/feeds_ex": "^1.0@alpha",
+        "drupal/feeds_tamper": "^2.0@beta",
+        "drupal/field_group": "^4.0",
+        "drupal/field_group_bootstrap": "^3.0",
+        "drupal/file_browser": "^2.0",
+        "drupal/fontawesome": "^3.0",
+        "drupal/form_mode_manager": "^3.0",
+        "drupal/genpass": "^2.0",
+        "drupal/geofield": "^10.3",
+        "drupal/google_analytics": "^4.0",
+        "drupal/honeypot": "^2.0",
+        "drupal/image_widget_crop": "^3.0",
+        "drupal/imce": "^3.0",
+        "drupal/inline_entity_form": "^3.0@RC",
+        "drupal/jquery_ui": "^1.4",
+        "drupal/jquery_ui_accordion": "^2",
+        "drupal/jquery_ui_datepicker": "^2.1",
+        "drupal/jquery_ui_draggable": "^2.1",
+        "drupal/jquery_ui_droppable": "^2.1",
+        "drupal/jquery_ui_effects": "^2.0",
+        "drupal/jquery_ui_menu": "^2.0",
+        "drupal/jquery_ui_slider": "^2.1",
+        "drupal/jquery_ui_sortable": "^2.1",
+        "drupal/jquery_ui_tabs": "^2.0",
+        "drupal/jquery_ui_touch_punch": "^1.1",
+        "drupal/jsonapi_extras": "^3.16",
+        "drupal/lazy_views": "^1.0",
+        "drupal/libraries": "^4.0",
+        "drupal/login_emailusername": "^3.0",
+        "drupal/masquerade": "^2.0",
+        "drupal/meaofd": "^1.1",
+        "drupal/metatag": "^2.1",
+        "drupal/miniorange_saml": "^3.0",
+        "drupal/module_filter": "^5.0",
+        "drupal/module_missing_message_fixer": "^2.0",
+        "drupal/page_manager": "^4.0",
+        "drupal/panels": "^4.3",
+        "drupal/paragraphs": "^1.3",
+        "drupal/pathauto": "^1.6",
+        "drupal/pdf": "^1.2",
+        "drupal/prepopulate": "^2.4",
+        "drupal/realname": "^2.0",
+        "drupal/recaptcha": "^3.0",
+        "drupal/redirect": "^1.5",
+        "drupal/redis": "^1.8",
+        "drupal/remove_http_headers": "^2.1",
+        "drupal/remove_username": "^1.4",
+        "drupal/rest_api_authentication": "^3.0",
+        "drupal/restui": "^1.16",
+        "drupal/search_api": "^1.38",
+        "drupal/seckit": "^2.0",
+        "drupal/select_or_other": "^4.0",
+        "drupal/set_author": "1.2.x-dev@dev",
+        "drupal/shs": "^2.0",
+        "drupal/simple_timeline": "^3.0",
+        "drupal/slick": "^3.0",
+        "drupal/slick_views": "^3.0",
+        "drupal/smtp": "1.x-dev#268f38ea35d194842cb68e82454cd7ee9cd28906",
+        "drupal/stable": "^2.1",
+        "drupal/superfish": "^1.2",
+        "drupal/svg_image": "^3.0",
+        "drupal/taxonomy_manager": "^2.0",
+        "drupal/token": "^1.6",
+        "drupal/toolbar_menu": "^3.0",
+        "drupal/twig_tweak": "^3.2",
+        "drupal/unlimited_number": "^2.0",
+        "drupal/upgrade_status": "^4.0",
+        "drupal/video": "^3.0",
+        "drupal/view_mode_page": "^4.0",
+        "drupal/views_accordion": "^2.0",
+        "drupal/views_aggregator": "^2.1",
+        "drupal/views_block_filter_block": "^2.0",
+        "drupal/views_bulk_edit": "^3.0",
+        "drupal/views_bulk_operations": "^4.1",
+        "drupal/views_contextual_filters_or": "^1.0",
+        "drupal/views_data_export": "^1.0@beta",
+        "drupal/views_field_view": "^1.0@beta",
+        "drupal/views_natural_sort": "^2.0@alpha",
+        "drupal/webform": "^6.3",
+        "drupal/webform_bootstrap-webform_bootstrap": "^1.0",
+        "drupal/workbench": "^1.4",
+        "drupal/yearonly": "^9.0",
+        "drush/drush": "^13",
+        "guzzlehttp/guzzle": "^7.0",
+        "mglaman/composer-drupal-lenient": "^1.0",
+        "noli42/chosen": "3.0.0",
+        "openeuropa/composer-artifacts": "^1.0@alpha",
+        "openeuropa/oe_authentication": "^1.13",
+        "peekmo/jsonpath": "^1.1"
+    },
+    "require-dev": {
+        "drupal/coder": "^8.3",
+        "drupal/core-dev": "^10",
+        "kint-php/kint": "^5.0",
+        "mikey179/vfsstream": "~1.2"
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8"
+        },
+        {
+            "type": "package",
+            "package": {
+                "name": "noli42/chosen",
+                "version": "3.0.0",
+                "type": "drupal-library",
+                "dist": {
+                    "url": "https://github.com/noli42/chosen/releases/download/3.0.0/chosen-assets-v3.0.0.zip",
+                    "type": "zip"
+                }
+            }
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Akp\\Libraries\\": "scripts/Libraries/"
+        }
+    },
+    "scripts": {
+        "pre-install-cmd": "Akp\\Libraries\\ComposerCommands::fetch",
+        "pre-update-cmd": "Akp\\Libraries\\ComposerCommands::fetch",
+        "post-install-cmd": "Akp\\Libraries\\ComposerCommands::apply",
+        "post-update-cmd": "Akp\\Libraries\\ComposerCommands::apply",
+        "libraries:outdated": "Akp\\Libraries\\ComposerCommands::outdated",
+        "libraries:check": "Akp\\Libraries\\ComposerCommands::check",
+        "libraries:update": [
+            "Akp\\Libraries\\ComposerCommands::update",
+            "@composer update --lock @no_additional_args"
+        ]
+    },
+    "scripts-descriptions": {
+        "libraries:outdated": "Lists every front-end library: its version, what is newer, which module asks for it, what is on hold.",
+        "libraries:check": "Says what the next install would fetch into and move out of web/libraries, changing nothing.",
+        "libraries:update": "Updates a library (-- <key>, -- <key>@<version>, -- <set>), or with no argument records the lines of extra.libraries that libraries.lock.json lacks."
+    },
+    "minimum-stability": "dev",
+    "extra": {
+		"enable-patching": true,
+        "composer-exit-on-patch-failure": false,
+        "patchLevel": {
+            "drupal/core": "-p2"
+        },
+        "patches": {
+            "drupal/advagg": {
+                "Remove depricated function": "patches/advagg-deprecated-dynamic-property-3375725-17.patch"
+            },
+            "drupal/better_exposed_filters": {
+                "Auto-submit a text field on input, not keyup, so a paste or autofill filters too": "patches/better_exposed_filters-autosubmit-on-input.patch"
+            },
+            "drupal/cheeseburger_menu": {
+                "Remove the jQuery dependency from the menu behaviour": "patches/cheeseburger_menu-remove-jquery-dependency.patch"
+            },
+            "drupal/entity_share_cron": {
+                "Drupal 11 compatibility (#3430244)": "patches/entity_share_cron-3.0.2-3430244-d11.patch"
+            },
+            "drupal/image_widget_crop": {
+                "jQuery 4: call the Cropper instance, not the plugin by method name (#3526211)": "patches/image_widget_crop-3526211-jquery4.patch"
+            },
+            "drupal/webform": {
+                "webform_access: cacheable access-group admin check, so the admin toolbar can be cached": "patches/webform-access-group-admin-access-cacheable.patch"
+            },
+            "noli42/chosen": {
+                "aria-busy on the results list while it fills": "patches/noli42-chosen-aria-busy.patch"
+            },
+            "openeuropa/oe_authentication": {
+                "Its sanitize command names the classes of Drush 13": "patches/oe_authentication-1.16.0-drush13-sanitize-classes.patch"
+            }
+        },
+        "drupal-composer-helper": {
+            "web-prefix": "web"
+        },
+		"drupal-scaffold": {
+            "locations": {
+                "web-root": "web/"
+            },
+			"symlink": true,
+			"overwrite": true,
+			"file-mapping": {
+				"[web-root]/.htaccess": false,
+				"[web-root]/robots.txt": {
+					"append": "robots-additions.txt"
+				}
+			}
+        },
+        "installer-paths": {
+            "web/core": ["type:drupal-core"],
+			"web/libraries/{$name}": [
+                "type:drupal-library"
+            ],
+			"web/modules/contrib/{$name}": ["type:drupal-module"],
+			"web/profiles/contrib/{$name}": ["type:drupal-profile"],
+			"web/themes/contrib/{$name}": ["type:drupal-theme"],
+			"web/drush/{$name}": ["type:drupal-drush"],
+			"web/modules/custom/{$name}": ["type:drupal-custom-module"],
+			"web/themes/custom/{$name}": ["type:drupal-custom-theme"]
+        },
+        "drupal-lenient": {
+            "allowed-list": ["drupal/entity_share_cron"]
+        },
+        "libraries": {
+            "*": {
+                "url": "https://registry.npmjs.org/{$id}/-/{$id}-{$version}.tgz"
+            },
+            "bootstrap": {
+                "version": "5.3.8"
+            },
+            "echarts": {
+                "version": "5.5.1"
+            },
+            "mapbox-gl": {
+                "version": "3.12.0"
+            },
+            "flatpickr": {
+                "version": "4.6.13"
+            },
+            "geotiff": {
+                "version": "3.0.5"
+            },
+            "wellknown": {
+                "version": "0.5.0"
+            },
+            "datatables.net-1.13.11": {
+                "version": "1.13.11",
+                "url": "https://registry.npmjs.org/datatables.net/-/datatables.net-{$version}.tgz",
+                "set": "datatables-1",
+                "hold": "biopama_libraries is written for DataTables 1."
+            },
+            "datatables.net-bs4": {
+                "version": "1.13.11",
+                "set": "datatables-1",
+                "hold": "biopama_libraries is written for DataTables 1."
+            },
+            "datatables.net-buttons-2.4.2": {
+                "version": "2.4.2",
+                "url": "https://registry.npmjs.org/datatables.net-buttons/-/datatables.net-buttons-{$version}.tgz",
+                "set": "datatables-1",
+                "hold": "biopama_libraries is written for DataTables 1."
+            },
+            "datatables.net-buttons-bs4": {
+                "version": "2.4.2",
+                "set": "datatables-1",
+                "hold": "biopama_libraries is written for DataTables 1."
+            },
+            "datatables.net-colreorder": {
+                "version": "1.7.0",
+                "set": "datatables-1",
+                "hold": "biopama_libraries is written for DataTables 1."
+            },
+            "datatables.net-colreorder-bs4": {
+                "version": "1.7.0",
+                "set": "datatables-1",
+                "hold": "biopama_libraries is written for DataTables 1."
+            },
+            "datatables.net-responsive": {
+                "version": "2.5.0",
+                "set": "datatables-1",
+                "hold": "biopama_libraries is written for DataTables 1."
+            },
+            "datatables.net-responsive-bs4": {
+                "version": "2.5.0",
+                "set": "datatables-1",
+                "hold": "biopama_libraries is written for DataTables 1."
+            },
+            "pdfmake-0.1.36": {
+                "version": "0.1.36",
+                "url": "https://registry.npmjs.org/pdfmake/-/pdfmake-{$version}.tgz",
+                "hold": "biopama_libraries' PDF export; the main line is the energy tool's 0.2.12."
+            },
+            "choices": {
+                "version": "11.0.2",
+                "url": "https://github.com/Choices-js/Choices/archive/refs/tags/v{$version}.zip"
+            },
+            "codemirror": {
+                "version": "5.65.12",
+                "url": "https://github.com/components/codemirror/archive/refs/tags/{$version}.zip"
+            },
+            "jquery.chosen": {
+                "version": "1.8.7",
+                "url": "https://github.com/harvesthq/chosen/releases/download/v{$version}/chosen_v{$version}.zip"
+            },
+            "jquery.image-picker": {
+                "version": "0.3.1",
+                "url": "https://github.com/rvera/image-picker/archive/refs/tags/{$version}.zip"
+            },
+            "jquery.inputmask": {
+                "version": "5.0.9",
+                "url": "https://github.com/RobinHerbots/jquery.inputmask/archive/refs/tags/{$version}.zip"
+            },
+            "jquery.intl-tel-input": {
+                "version": "17.0.19",
+                "url": "https://github.com/jackocnr/intl-tel-input/archive/refs/tags/v{$version}.zip"
+            },
+            "jquery.rateit": {
+                "version": "1.1.5",
+                "url": "https://github.com/gjunge/rateit.js/archive/refs/tags/{$version}.zip"
+            },
+            "jquery.select2": {
+                "version": "4.0.13",
+                "url": "https://github.com/select2/select2/archive/refs/tags/{$version}.zip"
+            },
+            "jquery.textcounter": {
+                "version": "0.9.1",
+                "url": "https://github.com/ractoon/jQuery-Text-Counter/archive/refs/tags/{$version}.zip"
+            },
+            "jquery.timepicker": {
+                "version": "1.14.0",
+                "url": "https://github.com/jonthornton/jquery-timepicker/archive/refs/tags/{$version}.zip"
+            },
+            "popperjs": {
+                "version": "2.11.6",
+                "url": "https://registry.npmjs.org/@popperjs/core/-/core-{$version}.tgz"
+            },
+            "progress-tracker": {
+                "version": "2.0.7",
+                "url": "https://github.com/NigelOToole/progress-tracker/archive/refs/tags/{$version}.zip"
+            },
+            "signature_pad": {
+                "version": "2.3.0",
+                "url": "https://github.com/szimek/signature_pad/archive/refs/tags/v{$version}.zip"
+            },
+            "svg-pan-zoom": {
+                "version": "3.6.1",
+                "url": "https://github.com/ariutta/svg-pan-zoom/archive/refs/tags/{$version}.zip"
+            },
+            "tabby": {
+                "version": "12.0.3",
+                "url": "https://github.com/cferdinandi/tabby/archive/refs/tags/v{$version}.zip"
+            },
+            "tippyjs": {
+                "version": "6.3.7",
+                "url": "https://registry.npmjs.org/tippy.js/-/tippy.js-{$version}.tgz"
+            },
+            "fontawesome": {
+                "version": "7.3.1",
+                "url": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-{$version}.tgz"
+            },
+            "slick": {
+                "version": "1.8.0",
+                "url": "https://github.com/kenwheeler/slick/archive/refs/tags/{$version}.zip"
+            },
+            "masonry": {
+                "version": "4.2.2",
+                "url": "https://github.com/desandro/masonry/archive/refs/tags/v{$version}.zip"
+            },
+            "imagesloaded": {
+                "version": "4.1.4",
+                "url": "https://github.com/desandro/imagesloaded/archive/refs/tags/v{$version}.zip"
+            },
+            "backbone": {
+                "version": "1.6.1"
+            },
+            "underscore": {
+                "version": "1.13.8"
+            },
+            "mark.js/jquery.mark.min.js": {
+                "version": "8.11.1",
+                "url": "https://raw.githubusercontent.com/julkue/mark.js/{$version}/dist/jquery.mark.min.js"
+            },
+            "pdf.js": {
+                "version": "5.4.149",
+                "url": "https://github.com/mozilla/pdf.js/releases/download/v{$version}/pdfjs-{$version}-dist.zip"
+            },
+            "dropzone": {
+                "version": "5.4.0",
+                "url": "https://github.com/enyo/dropzone/archive/v{$version}.zip"
+            },
+            "spectrum": {
+                "version": "1.8.1",
+                "url": "https://github.com/bgrins/spectrum/archive/refs/tags/{$version}.zip"
+            },
+            "jquery-simple-color": {
+                "version": "1.2.3",
+                "url": "https://github.com/recurser/jquery-simple-color/archive/refs/tags/v{$version}.zip"
+            },
+            "cropper": {
+                "version": "4.1.0"
+            },
+            "jquery.fancytree": {
+                "version": "2.38.3",
+                "url": "https://github.com/mar10/fancytree/archive/refs/tags/v{$version}.zip"
+            },
+            "ol": {
+                "version": "10.9.0"
+            },
+            "papaparse": {
+                "version": "5.7.0"
+            },
+            "dropzone-5.9.3": {
+                "version": "5.9.3",
+                "url": "https://registry.npmjs.org/dropzone/-/dropzone-{$version}.tgz",
+                "hold": "akp_serviceapi is written for Dropzone 5.9; the main line is the one dropzonejs needs."
+            },
+            "highcharts": {
+                "version": "12.4.0"
+            },
+            "materialize-css": {
+                "version": "1.0.0"
+            },
+            "wnumb": {
+                "version": "1.0.4"
+            },
+            "mapbox-gl-geocoder": {
+                "version": "2.3.0",
+                "url": "https://registry.npmjs.org/@mapbox/mapbox-gl-geocoder/-/mapbox-gl-geocoder-{$version}.tgz"
+            },
+            "jquery": {
+                "version": "3.7.1"
+            },
+            "mapbox-gl-2.15.0": {
+                "version": "2.15.0",
+                "url": "https://registry.npmjs.org/mapbox-gl/-/mapbox-gl-{$version}.tgz",
+                "hold": "pa_dynamics is written for Mapbox GL 2."
+            },
+            "bootstrap-4.2.1": {
+                "version": "4.2.1",
+                "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-{$version}.tgz",
+                "hold": "The static tools are written for Bootstrap 4."
+            },
+            "mapbox-gl-draw-0.18.0": {
+                "version": "0.18.0",
+                "url": "https://registry.npmjs.org/@mapbox/mapbox-gl-draw/-/mapbox-gl-draw-{$version}.tgz",
+                "hold": "The stylesheet the static tools and the energy tool (akp_tools) load."
+            },
+            "material-icons": {
+                "version": "1.13.14"
+            },
+            "fontsource-montserrat": {
+                "version": "5.2.8",
+                "url": "https://registry.npmjs.org/@fontsource/montserrat/-/montserrat-{$version}.tgz"
+            },
+            "turf": {
+                "version": "7.1.0",
+                "url": "https://registry.npmjs.org/@turf/turf/-/turf-{$version}.tgz"
+            },
+            "mapbox-gl-draw": {
+                "version": "1.4.3",
+                "url": "https://registry.npmjs.org/@mapbox/mapbox-gl-draw/-/mapbox-gl-draw-{$version}.tgz"
+            },
+            "mapbox-gl-draw-rectangle-mode": {
+                "version": "1.0.3"
+            },
+            "auto-animate": {
+                "version": "0.10.0",
+                "url": "https://registry.npmjs.org/@formkit/auto-animate/-/auto-animate-{$version}.tgz"
+            },
+            "countup.js": {
+                "version": "2.10.1"
+            },
+            "jmespath": {
+                "version": "0.16.0"
+            },
+            "colorbrewer": {
+                "version": "1.7.0"
+            },
+            "simple-statistics": {
+                "version": "7.12.1",
+                "hold": "8.0.0 is a new major published 2026-10-28; the statistics classification is written against 7.x."
+            },
+            "bootstrap-icons": {
+                "version": "1.11.3"
+            },
+            "d3": {
+                "version": "5.16.0",
+                "hold": "The energy tools (akp_tools) are written for D3 5."
+            },
+            "d3-selection-multi": {
+                "version": "1.0.1",
+                "hold": "The energy tools (akp_tools) are written for D3 5."
+            },
+            "d3-scale-chromatic": {
+                "version": "1.5.0",
+                "hold": "The energy tools (akp_tools) are written for D3 5."
+            },
+            "mapbox-gl-1.4.0": {
+                "version": "1.4.0",
+                "url": "https://registry.npmjs.org/mapbox-gl/-/mapbox-gl-{$version}.tgz",
+                "hold": "The energy tools (akp_tools) are written for Mapbox GL 1."
+            },
+            "datatables.net": {
+                "version": "2.1.8",
+                "set": "datatables"
+            },
+            "datatables.net-dt": {
+                "version": "2.1.8",
+                "set": "datatables"
+            },
+            "datatables.net-buttons": {
+                "version": "3.2.0",
+                "set": "datatables"
+            },
+            "datatables.net-buttons-dt": {
+                "version": "3.2.0",
+                "set": "datatables"
+            },
+            "datatables.net-fixedcolumns": {
+                "version": "5.0.4",
+                "set": "datatables"
+            },
+            "datatables.net-fixedcolumns-dt": {
+                "version": "5.0.4",
+                "set": "datatables"
+            },
+            "datatables.net-fixedheader": {
+                "version": "4.0.1",
+                "set": "datatables"
+            },
+            "datatables.net-fixedheader-dt": {
+                "version": "4.0.1",
+                "set": "datatables"
+            },
+            "datatables.net-responsive-dt": {
+                "version": "3.0.3",
+                "set": "datatables"
+            },
+            "jszip": {
+                "version": "3.10.1",
+                "set": "datatables"
+            },
+            "datatables.net-fixedheader-3.1.9": {
+                "version": "3.1.9",
+                "url": "https://registry.npmjs.org/datatables.net-fixedheader/-/datatables.net-fixedheader-{$version}.tgz",
+                "hold": "PV-DEI (akp_tools) loads FixedHeader 3 on top of the energy tools' DataTables."
+            },
+            "pdfmake": {
+                "version": "0.2.12"
+            },
+            "pdfmake-0.2.7": {
+                "version": "0.2.7",
+                "url": "https://registry.npmjs.org/pdfmake/-/pdfmake-{$version}.tgz",
+                "hold": "The energy tools' DataTables export (akp_tools) is built with pdfmake 0.2.7 and its fonts."
+            },
+            "pdfmake-0.2.0-alpha.0/pdfmake.min.js": {
+                "version": "5c6ddca239d4d3c3c0e71a944f9646117069487e",
+                "url": "https://raw.githubusercontent.com/bpampuch/pdfmake/{$version}/build/pdfmake.min.js",
+                "hold": "The energy tool's test copy (akp_tools) loads this development build, pdfmake 0.2.0-alpha.0: a commit, never released."
+            },
+            "highcharts-10.3.3": {
+                "version": "10.3.3",
+                "url": "https://registry.npmjs.org/highcharts/-/highcharts-{$version}.tgz",
+                "hold": "The energy tool (akp_tools) is written for Highcharts 10."
+            },
+            "lodash": {
+                "version": "4.17.21"
+            },
+            "moment": {
+                "version": "2.30.1"
+            },
+            "html2canvas": {
+                "version": "1.1.5"
+            },
+            "popperjs-2.11.8": {
+                "version": "2.11.8",
+                "url": "https://registry.npmjs.org/@popperjs/core/-/core-{$version}.tgz",
+                "hold": "The energy tool (akp_tools) loads Popper 2.11.8; the main line is the one webform needs."
+            },
+            "turf-7.0.0-alpha.2": {
+                "version": "7.0.0-alpha.2",
+                "url": "https://registry.npmjs.org/@turf/turf/-/turf-{$version}.tgz",
+                "hold": "The energy tool (akp_tools) loads this Turf pre-release."
+            },
+            "turf-5.1.6": {
+                "version": "5.1.6",
+                "url": "https://registry.npmjs.org/@turf/turf/-/turf-{$version}.tgz",
+                "hold": "The energy tool's test copy (akp_tools) is written for Turf 5."
+            },
+            "mapbox-gl-draw-1.0.9": {
+                "version": "1.0.9",
+                "url": "https://registry.npmjs.org/@mapbox/mapbox-gl-draw/-/mapbox-gl-draw-{$version}.tgz",
+                "hold": "The energy tool (akp_tools) is written for Mapbox Draw 1.0."
+            },
+            "jquery-color": {
+                "version": "3.0.0-alpha.2"
+            },
+            "jquery.nice-number": {
+                "version": "2.1.0"
+            },
+            "screenfull": {
+                "version": "4.2.1",
+                "hold": "The energy tool (akp_tools) is written for screenfull 4."
+            },
+            "topojson-client": {
+                "version": "1.8.0",
+                "hold": "PV-DEI (akp_tools) is written for TopoJSON 1."
+            },
+            "fontsource-open-sans": {
+                "version": "5.0.0",
+                "url": "https://registry.npmjs.org/@fontsource/open-sans/-/open-sans-{$version}.tgz"
+            }
+        }
+    },
+    "prefer-stable": true,
+    "conflict": {
+        "consolidation/robo": ">=5.2.0 <5.2.4",
+        "drupal/drupal": "*"
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true,
+        "allow-plugins": {
+            "composer/installers": true,
+            "cweagans/composer-patches": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "drupal/console-extend-plugin": true,
+            "drupal/core-composer-scaffold": true,
+            "drupal/core-project-message": true,
+            "mglaman/composer-drupal-lenient": true,
+            "openeuropa/composer-artifacts": true,
+            "php-http/discovery": true,
+            "phpstan/extension-installer": true,
+            "tbachert/spi": true
+        },
+        "platform": {
+            "php": "8.3.30"
+        },
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}

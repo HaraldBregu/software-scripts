@@ -1,0 +1,20 @@
+oe_authentication 1.16.0: the sanitize command of oe_authentication_user_fields
+names two classes by their Drush 12 names. Drush 13 has them in
+Drush\Commands\sql\sanitize, and no longer has the old SanitizeCommands, so
+every Drush command that boots Drupal failed with "Class not found" while
+that module is enabled. Carried until the site moves to oe_authentication
+1.22 with CAS 3.
+
+--- a/modules/oe_authentication_user_fields/src/Drush/Commands/sql/UserSanitizeCommand.php	2026-11-13 05:36:37.690016413 +0000
++++ b/modules/oe_authentication_user_fields/src/Drush/Commands/sql/UserSanitizeCommand.php	2026-11-13 05:36:37.692016417 +0000
+@@ -10,8 +10,8 @@
+ use Drupal\Core\Entity\EntityTypeManagerInterface;
+ use Drush\Attributes as CLI;
+ use Drush\Commands\DrushCommands;
+-use Drush\Drupal\Commands\sql\SanitizeCommands;
+-use Drush\Drupal\Commands\sql\SanitizePluginInterface;
++use Drush\Commands\sql\sanitize\SanitizeCommands;
++use Drush\Commands\sql\sanitize\SanitizePluginInterface;
+ use Symfony\Component\Console\Input\InputInterface;
+ use Symfony\Component\DependencyInjection\ContainerInterface;
+ 

@@ -1,0 +1,21 @@
+
+# ===========================================================================
+# AKP additions — appended to Drupal core's robots.txt automatically by
+# composer (drupal-scaffold "append" mapping in composer.json).
+# Edit THIS file, never web/robots.txt — that file is regenerated from
+# core's original + this block on every composer install/update.
+# ===========================================================================
+
+User-agent: *
+# GeoServer map endpoints: expensive to render, not for crawling
+# (added 2026-08-12 after bot-flood incidents froze the server)
+Disallow: /geoserver/
+
+# ---------------------------------------------------------------------------
+# Never add "Disallow: /" here to hide a non-production copy of the site.
+# 1. Every environment built from this repo gets this file, production too.
+# 2. A crawler that may not fetch a page never sees its noindex header or its
+#    403, so URLs it already knows stay in the index ("Indexed, though
+#    blocked by robots.txt"). akp-dev is kept out by its server config
+#    instead: X-Robots-Tag noindex plus a bot 403 in vhost_nginx.conf.
+# ---------------------------------------------------------------------------

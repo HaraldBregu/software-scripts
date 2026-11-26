@@ -1,0 +1,52 @@
+diff --git a/js/ImageWidgetCropType.js b/js/ImageWidgetCropType.js
+index 4475f614db815fc6e95e5c495ca23c5d985d6769..db891b3a84aa7e674b28b33616ac36c8da1ffcbf 100644
+--- a/js/ImageWidgetCropType.js
++++ b/js/ImageWidgetCropType.js
+@@ -502,7 +502,7 @@
+     if (this.showDefaultCrop) {
+       // All data returned by cropper plugin multiple with delta in order to get
+       // proper crop sizes for original image.
+-      this.setValue(this.$image.cropper('getData'), this.naturalDelta);
++      this.setValue(this.cropper.getData(), this.naturalDelta);
+       this.$wrapper.trigger('summaryUpdated');
+     }
+   };
+@@ -630,20 +630,23 @@
+    * @see Drupal.ImageWidgetCrop.prototype.resize
+    */
+   Drupal.ImageWidgetCropType.prototype.resize = function () {
+-    // Immediately return if currently not visible.
+-    if (!this.visible) {
++    // Immediately return if currently not visible, or not initialized yet.
++    if (!this.visible || !this.cropper) {
+       return;
+     }
+ 
++    // Call the Cropper instance directly, as the other handlers do: the
++    // jQuery plugin dispatches method names through $.isFunction(), which
++    // jQuery 4 (Drupal 11) no longer has.
+     // Get previous data for cropper.
+-    var canvasDataOld = this.$image.cropper('getCanvasData');
+-    var cropBoxData = this.$image.cropper('getCropBoxData');
++    var canvasDataOld = this.cropper.getCanvasData();
++    var cropBoxData = this.cropper.getCropBoxData();
+ 
+     // Re-render cropper.
+-    this.$image.cropper('render');
++    this.cropper.render();
+ 
+     // Get new data for cropper and calculate resize ratio.
+-    var canvasDataNew = this.$image.cropper('getCanvasData');
++    var canvasDataNew = this.cropper.getCanvasData();
+     var ratio = 1;
+     if (canvasDataOld.width !== 0) {
+       ratio = canvasDataNew.width / canvasDataOld.width;
+@@ -653,7 +656,7 @@
+     $.each(cropBoxData, function (index, value) {
+       cropBoxData[index] = value * ratio;
+     });
+-    this.$image.cropper('setCropBoxData', cropBoxData);
++    this.cropper.setCropBoxData(cropBoxData);
+ 
+     this.updateHardLimits();
+     this.updateSoftLimits();

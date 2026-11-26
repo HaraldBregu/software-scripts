@@ -1,0 +1,44 @@
+--- a/modules/webform_access/src/Access/WebformAccessGroupAccess.php
++++ b/modules/webform_access/src/Access/WebformAccessGroupAccess.php
+@@ -19,17 +19,33 @@
+   public static function checkAdminAccess() {
+     $account = \Drupal::currentUser();
+     if ($account->hasPermission('administer webform')) {
+-      $access_result = AccessResult::allowed();
++      return AccessResult::allowed()->cachePerPermissions();
+     }
+-    elseif (static::isAdmin($account)) {
+-      $access_result = AccessResult::allowed();
+-      $access_result->addCacheTags(['webform_access_group_list']);
+-    }
+-    else {
+-      $access_result = AccessResult::neutral();
++
++    $access_result = static::isAdmin($account) ? AccessResult::allowed() : AccessResult::neutral();
++    // Adding the current user proxy as a dependency made this result, and
++    // every admin menu showing its link, uncacheable (max-age 0). The answer
++    // only varies by user while some access group has an admin; saving a group
++    // invalidates webform_access_group_list.
++    $access_result->cachePerPermissions()->addCacheTags(['webform_access_group_list']);
++    if (static::hasAdmins()) {
++      $access_result->cachePerUser();
+     }
++    return $access_result;
++  }
+ 
+-    return $access_result->addCacheableDependency($account);
++  /**
++   * Determine if any access group has an administrator.
++   *
++   * @return bool
++   *   TRUE if at least one access group has an administrator.
++   */
++  protected static function hasAdmins() {
++    return (bool) \Drupal::database()->select('webform_access_group_admin', 'gu')
++      ->fields('gu', ['group_id'])
++      ->range(0, 1)
++      ->execute()
++      ->fetchField();
+   }
+ 
+   /**

@@ -1,0 +1,20 @@
+--- a/chosen.js
++++ b/chosen.js
+@@ -684,7 +684,7 @@
+   <div class="chosen-search">
+     <input class="chosen-search-input" type="text" autocomplete="off" role="combobox" aria-expanded="false" aria-haspopup="true" aria-autocomplete="list" autocomplete="off" />
+   </div>
+-  <ul class="chosen-results" role="listbox"></ul>
++  <ul class="chosen-results" role="listbox" aria-busy="true"></ul>
+ </div>`;
+     }
+ 
+@@ -695,7 +695,7 @@
+   </li>
+ </ul>
+ <div class="chosen-drop">
+-  <ul class="chosen-results" role="listbox"></ul>
++  <ul class="chosen-results" role="listbox" aria-busy="true"></ul>
+ </div>`;
+     }
+ 

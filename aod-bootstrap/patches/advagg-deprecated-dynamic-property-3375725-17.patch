@@ -1,0 +1,48 @@
+diff --git a/advagg_bundler/src/Asset/AdvaggCssCollectionGrouper.php b/advagg_bundler/src/Asset/AdvaggCssCollectionGrouper.php
+index 0feb532..98595c5 100644
+--- a/advagg_bundler/src/Asset/AdvaggCssCollectionGrouper.php
++++ b/advagg_bundler/src/Asset/AdvaggCssCollectionGrouper.php
+@@ -11,6 +11,13 @@ use Drupal\Core\Config\ConfigFactoryInterface;
+  */
+ class AdvaggCssCollectionGrouper extends CssCollectionGrouper implements AssetCollectionGrouperInterface {
+ 
++  /**
++   * The config for advagg_bundler.
++   *
++   * @var \Drupal\Core\Config\ImmutableConfig
++   */
++  protected $config;
++
+   /**
+    * Construct the grouper instance.
+    *
+diff --git a/advagg_bundler/src/Asset/AdvaggJsCollectionGrouper.php b/advagg_bundler/src/Asset/AdvaggJsCollectionGrouper.php
+index a791f30..05126cf 100644
+--- a/advagg_bundler/src/Asset/AdvaggJsCollectionGrouper.php
++++ b/advagg_bundler/src/Asset/AdvaggJsCollectionGrouper.php
+@@ -11,6 +11,13 @@ use Drupal\Core\Config\ConfigFactoryInterface;
+  */
+ class AdvaggJsCollectionGrouper extends JsCollectionGrouper implements AssetCollectionGrouperInterface {
+ 
++  /**
++   * The config for advagg_bundler.
++   *
++   * @var \Drupal\Core\Config\ImmutableConfig
++   */
++  protected $config;
++
+   /**
+    * Construct the grouper instance.
+    *
+diff --git a/advagg_js_minify/jsminplus.inc b/advagg_js_minify/jsminplus.inc
+index 658dc46..23e7783 100644
+--- a/advagg_js_minify/jsminplus.inc
++++ b/advagg_js_minify/jsminplus.inc
+@@ -1794,6 +1794,7 @@ class JSCompilerContext {
+   }
+ }
+ 
++#[\AllowDynamicProperties]
+ class JSNode {
+   private $type;
+   private $value;

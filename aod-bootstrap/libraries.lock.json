@@ -1,0 +1,487 @@
+{
+    "auto-animate": {
+        "version": "0.10.0",
+        "url": "https://registry.npmjs.org/@formkit/auto-animate/-/auto-animate-0.10.0.tgz",
+        "checksum": "0944e43487ac888370f5b6ed047d94a60ec2cb5003f8381c6770abf9cb5a9196"
+    },
+    "backbone": {
+        "version": "1.6.1",
+        "url": "https://registry.npmjs.org/backbone/-/backbone-1.6.1.tgz",
+        "checksum": "552b5a9b867482c95c3fb589e0c746c5b7b5cd526326818b20407c65c59cb6e8"
+    },
+    "bootstrap": {
+        "version": "5.3.8",
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.8.tgz",
+        "checksum": "8f88f0021e9d4c9c7bba545bb7ac22663d4e41982e12f7b63c98db00a45be84f"
+    },
+    "bootstrap-4.2.1": {
+        "version": "4.2.1",
+        "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-4.2.1.tgz",
+        "checksum": "60e8d466a120259473a6f3d652992b644aa7e1778b14b30fe4e0188afb92a77f"
+    },
+    "bootstrap-icons": {
+        "version": "1.11.3",
+        "url": "https://registry.npmjs.org/bootstrap-icons/-/bootstrap-icons-1.11.3.tgz",
+        "checksum": "a9b8c4d3f7fe2bfc522e6537d5d034bbc848c0cebdb298ff8d1daf14f6740864"
+    },
+    "choices": {
+        "version": "11.0.2",
+        "url": "https://github.com/Choices-js/Choices/archive/refs/tags/v11.0.2.zip",
+        "checksum": "ef11a231d9157545c0b6ef52190cd84200a948a6a1cf5d5e4395582b0f68cc22"
+    },
+    "codemirror": {
+        "version": "5.65.12",
+        "url": "https://github.com/components/codemirror/archive/refs/tags/5.65.12.zip",
+        "checksum": "a609812b6d63d4fd5085e873c230b38e4173a763a408a7d0056e9d64e0bab0af"
+    },
+    "colorbrewer": {
+        "version": "1.7.0",
+        "url": "https://registry.npmjs.org/colorbrewer/-/colorbrewer-1.7.0.tgz",
+        "checksum": "020dcd7e2209478ac56218beeb7ff722799baa2db36330f2350c78efcc78b613"
+    },
+    "countup.js": {
+        "version": "2.10.1",
+        "url": "https://registry.npmjs.org/countup.js/-/countup.js-2.10.1.tgz",
+        "checksum": "8a10bfdf9a60d5440f3b18a2f12305f75c5140d5f30763a91aa69152a8cc8a2b"
+    },
+    "cropper": {
+        "version": "4.1.0",
+        "url": "https://registry.npmjs.org/cropper/-/cropper-4.1.0.tgz",
+        "checksum": "8dae5934835071899cf1e9bc14cd12b6c232bb41ea04f26ac60378641fa0abae"
+    },
+    "d3": {
+        "version": "5.16.0",
+        "url": "https://registry.npmjs.org/d3/-/d3-5.16.0.tgz",
+        "checksum": "9aa0e08f93aaaf96e62bdc66a70b51123960b656a33cd8ecdfbbf4db1f305b48"
+    },
+    "d3-scale-chromatic": {
+        "version": "1.5.0",
+        "url": "https://registry.npmjs.org/d3-scale-chromatic/-/d3-scale-chromatic-1.5.0.tgz",
+        "checksum": "9bf0d20802a139a3444721ba2a938eeee96faae24356c2290aec623bff9bb0d4"
+    },
+    "d3-selection-multi": {
+        "version": "1.0.1",
+        "url": "https://registry.npmjs.org/d3-selection-multi/-/d3-selection-multi-1.0.1.tgz",
+        "checksum": "b1cb2dd817b173c0808186e024a05e6f9f9bf0e154b9b5717f8a3d23bc07e69c"
+    },
+    "datatables.net": {
+        "version": "2.1.8",
+        "url": "https://registry.npmjs.org/datatables.net/-/datatables.net-2.1.8.tgz",
+        "checksum": "c4bd34e1b1ba542cc99c95dc5674036d3b4e409f434b54a0a279f744845df132"
+    },
+    "datatables.net-1.13.11": {
+        "version": "1.13.11",
+        "url": "https://registry.npmjs.org/datatables.net/-/datatables.net-1.13.11.tgz",
+        "checksum": "df5b575627891c2a7868c3a2f26e74cdcffc3dd9902fc19ba10a65d20daf1b38"
+    },
+    "datatables.net-bs4": {
+        "version": "1.13.11",
+        "url": "https://registry.npmjs.org/datatables.net-bs4/-/datatables.net-bs4-1.13.11.tgz",
+        "checksum": "0c2c0649d394a6849033aee7552900d8369849518018e81132f9628b13e44eb4"
+    },
+    "datatables.net-buttons": {
+        "version": "3.2.0",
+        "url": "https://registry.npmjs.org/datatables.net-buttons/-/datatables.net-buttons-3.2.0.tgz",
+        "checksum": "3b0db96a65924fdcabe07ea651c0e793c0c7ec0d6a59455b9cb44ad9d01f6164"
+    },
+    "datatables.net-buttons-2.4.2": {
+        "version": "2.4.2",
+        "url": "https://registry.npmjs.org/datatables.net-buttons/-/datatables.net-buttons-2.4.2.tgz",
+        "checksum": "19d32676a76f486864aac4292abc8288e58425f345adc0c6e09dc9bf59c0534e"
+    },
+    "datatables.net-buttons-bs4": {
+        "version": "2.4.2",
+        "url": "https://registry.npmjs.org/datatables.net-buttons-bs4/-/datatables.net-buttons-bs4-2.4.2.tgz",
+        "checksum": "fb7ae63e3fb7d229af32e7a5dfc61ff7cd9c9549ea6d037cdfa94e72f742e82d"
+    },
+    "datatables.net-buttons-dt": {
+        "version": "3.2.0",
+        "url": "https://registry.npmjs.org/datatables.net-buttons-dt/-/datatables.net-buttons-dt-3.2.0.tgz",
+        "checksum": "8f83850025dc2b9e8fec759f326eb4b9b870b5ec9a65df382dfd1f09aa1ca5cf"
+    },
+    "datatables.net-colreorder": {
+        "version": "1.7.0",
+        "url": "https://registry.npmjs.org/datatables.net-colreorder/-/datatables.net-colreorder-1.7.0.tgz",
+        "checksum": "ea43d9d88cc4c332359dbc5c60febeb6e165dea1854d14039d56ab1e48b658cd"
+    },
+    "datatables.net-colreorder-bs4": {
+        "version": "1.7.0",
+        "url": "https://registry.npmjs.org/datatables.net-colreorder-bs4/-/datatables.net-colreorder-bs4-1.7.0.tgz",
+        "checksum": "a4a70477e18f7223d6cb097d073bbdf4cecf80c40f60a0e8328c42f46a134819"
+    },
+    "datatables.net-dt": {
+        "version": "2.1.8",
+        "url": "https://registry.npmjs.org/datatables.net-dt/-/datatables.net-dt-2.1.8.tgz",
+        "checksum": "c3f804e9e27e77ad35ae26d1c4def77c455c55a073f43d3b95c2d9330f9bd699"
+    },
+    "datatables.net-fixedcolumns": {
+        "version": "5.0.4",
+        "url": "https://registry.npmjs.org/datatables.net-fixedcolumns/-/datatables.net-fixedcolumns-5.0.4.tgz",
+        "checksum": "6616de1130424fcec0f40bd928b222086fda8312796c1416f690a7b77bd7b585"
+    },
+    "datatables.net-fixedcolumns-dt": {
+        "version": "5.0.4",
+        "url": "https://registry.npmjs.org/datatables.net-fixedcolumns-dt/-/datatables.net-fixedcolumns-dt-5.0.4.tgz",
+        "checksum": "f62e9d9e945b254b718400868721541402a0b59e47b77886c02019410ca6cd31"
+    },
+    "datatables.net-fixedheader": {
+        "version": "4.0.1",
+        "url": "https://registry.npmjs.org/datatables.net-fixedheader/-/datatables.net-fixedheader-4.0.1.tgz",
+        "checksum": "43cbd8dc8c634fdcd5e3e33d196413e3946522d8cc65102bcebc57961aa05e6e"
+    },
+    "datatables.net-fixedheader-3.1.9": {
+        "version": "3.1.9",
+        "url": "https://registry.npmjs.org/datatables.net-fixedheader/-/datatables.net-fixedheader-3.1.9.tgz",
+        "checksum": "f78325f22bb6dadf38bac6eb3a9903a3c4cdb9af4528119499505053b2ee015e"
+    },
+    "datatables.net-fixedheader-dt": {
+        "version": "4.0.1",
+        "url": "https://registry.npmjs.org/datatables.net-fixedheader-dt/-/datatables.net-fixedheader-dt-4.0.1.tgz",
+        "checksum": "04bf0aafed2549c8b89a047dff2f75ae36d296c2641f92d93e820f2000ddec60"
+    },
+    "datatables.net-responsive": {
+        "version": "2.5.0",
+        "url": "https://registry.npmjs.org/datatables.net-responsive/-/datatables.net-responsive-2.5.0.tgz",
+        "checksum": "4c19a7693a509f27f9492e1a6036691ce11aaea400822a8ed1cbc2ce1894ef6a"
+    },
+    "datatables.net-responsive-bs4": {
+        "version": "2.5.0",
+        "url": "https://registry.npmjs.org/datatables.net-responsive-bs4/-/datatables.net-responsive-bs4-2.5.0.tgz",
+        "checksum": "f6f01615cf6e99bc695b71e3243249a970409b9f3cc7d83f21dbd9b89221fc78"
+    },
+    "datatables.net-responsive-dt": {
+        "version": "3.0.3",
+        "url": "https://registry.npmjs.org/datatables.net-responsive-dt/-/datatables.net-responsive-dt-3.0.3.tgz",
+        "checksum": "362f6cf319dffdf90768db07cdeba28df993711f7473bc23844973f05230d054"
+    },
+    "dropzone": {
+        "version": "5.4.0",
+        "url": "https://github.com/enyo/dropzone/archive/v5.4.0.zip",
+        "checksum": "e6584cc3b6ea4c7af2d6170e376e2c346b386d0af66401712b1772c445ac528a"
+    },
+    "dropzone-5.9.3": {
+        "version": "5.9.3",
+        "url": "https://registry.npmjs.org/dropzone/-/dropzone-5.9.3.tgz",
+        "checksum": "b15fd576fb8c94b2d668e1d3ed4901d7c2bb8ff14a5f18650e9cbfc1e9bb5844"
+    },
+    "echarts": {
+        "version": "5.5.1",
+        "url": "https://registry.npmjs.org/echarts/-/echarts-5.5.1.tgz",
+        "checksum": "0ece6729106fce5e85887ebf149c4e7e33cb990ff2e3b5f083d970c18a97f5d8"
+    },
+    "flatpickr": {
+        "version": "4.6.13",
+        "url": "https://registry.npmjs.org/flatpickr/-/flatpickr-4.6.13.tgz",
+        "checksum": "4cf8af137ae5ecf12513f086456b713654ee95b817e36c788a1f65e0371e35ea"
+    },
+    "fontawesome": {
+        "version": "7.3.1",
+        "url": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-7.3.1.tgz",
+        "checksum": "a36b2db559c40593ad879e963cdbb3c3c7e2c718e3d26f9d769ce200d871d1f9"
+    },
+    "fontsource-montserrat": {
+        "version": "5.2.8",
+        "url": "https://registry.npmjs.org/@fontsource/montserrat/-/montserrat-5.2.8.tgz",
+        "checksum": "218c2909ddb2a80e4a546e1f770d28cc1559327734f0b661f6ea5e0feb7ce936"
+    },
+    "fontsource-open-sans": {
+        "version": "5.0.0",
+        "url": "https://registry.npmjs.org/@fontsource/open-sans/-/open-sans-5.0.0.tgz",
+        "checksum": "ccdc0a17d956ceff5b19fa68fd7f39502cd4f01c134beaa12bf93ea823da5189"
+    },
+    "geotiff": {
+        "version": "3.0.5",
+        "url": "https://registry.npmjs.org/geotiff/-/geotiff-3.0.5.tgz",
+        "checksum": "3aa6773f33b81828de6246b300cb66bb1f98e3048c262988bab2b41d3a1dce25"
+    },
+    "highcharts": {
+        "version": "12.4.0",
+        "url": "https://registry.npmjs.org/highcharts/-/highcharts-12.4.0.tgz",
+        "checksum": "cb25adbf64e881560ed63526e734bdb3fda39396f6d2df58198afc112bc7a8fd"
+    },
+    "highcharts-10.3.3": {
+        "version": "10.3.3",
+        "url": "https://registry.npmjs.org/highcharts/-/highcharts-10.3.3.tgz",
+        "checksum": "5436f022f7572b85f662cd4f8c3824004b97afc3fb3782d48048701d2c5d0025"
+    },
+    "html2canvas": {
+        "version": "1.1.5",
+        "url": "https://registry.npmjs.org/html2canvas/-/html2canvas-1.1.5.tgz",
+        "checksum": "2f8f00c4784011b319f184d506277eb7cbcc7bca7d6cd2aa447edcc98d597f39"
+    },
+    "imagesloaded": {
+        "version": "4.1.4",
+        "url": "https://github.com/desandro/imagesloaded/archive/refs/tags/v4.1.4.zip",
+        "checksum": "eca50513dc45331ed092feabefbc1b7c6200e302374bae44076e728b550d6169"
+    },
+    "jmespath": {
+        "version": "0.16.0",
+        "url": "https://registry.npmjs.org/jmespath/-/jmespath-0.16.0.tgz",
+        "checksum": "27041048fd5971dee7765d9347e0d36a8901abf6a4420cf980a3bfc760cfaa15"
+    },
+    "jquery": {
+        "version": "3.7.1",
+        "url": "https://registry.npmjs.org/jquery/-/jquery-3.7.1.tgz",
+        "checksum": "ae3658e65858ab30af957edf2df869b4e0fd06c5e28359e058f8bf3fdd20fd08"
+    },
+    "jquery-color": {
+        "version": "3.0.0-alpha.2",
+        "url": "https://registry.npmjs.org/jquery-color/-/jquery-color-3.0.0-alpha.2.tgz",
+        "checksum": "eb3a092785589e040bb756f37c19e4f06c146ef294a5d3a33b808e50981d8f92"
+    },
+    "jquery-simple-color": {
+        "version": "1.2.3",
+        "url": "https://github.com/recurser/jquery-simple-color/archive/refs/tags/v1.2.3.zip",
+        "checksum": "2c851dc021ffe16f1af543f3acefa830f0e4794a82d8ee78de7cf781002b7a55"
+    },
+    "jquery.chosen": {
+        "version": "1.8.7",
+        "url": "https://github.com/harvesthq/chosen/releases/download/v1.8.7/chosen_v1.8.7.zip",
+        "checksum": "c5e9af5b25f75b4e04a8cf7550269af577abf6a00265bf92e6467759d96ec1a2"
+    },
+    "jquery.fancytree": {
+        "version": "2.38.3",
+        "url": "https://github.com/mar10/fancytree/archive/refs/tags/v2.38.3.zip",
+        "checksum": "971f801832edec60cdb8ac06337023ae9cf37b5cee6d086058e826b2991373bd"
+    },
+    "jquery.image-picker": {
+        "version": "0.3.1",
+        "url": "https://github.com/rvera/image-picker/archive/refs/tags/0.3.1.zip",
+        "checksum": "416348300417c6e6bc4e5e3512bc35e03d3062fbb772ca0e44d3e89c18375c5c"
+    },
+    "jquery.inputmask": {
+        "version": "5.0.9",
+        "url": "https://github.com/RobinHerbots/jquery.inputmask/archive/refs/tags/5.0.9.zip",
+        "checksum": "67a2ac2c6658735670d643a088727462ed586a265e49bb9a4c8777570034aac9"
+    },
+    "jquery.intl-tel-input": {
+        "version": "17.0.19",
+        "url": "https://github.com/jackocnr/intl-tel-input/archive/refs/tags/v17.0.19.zip",
+        "checksum": "d2c94e21bcbb93b6f4afa16e69f0fb39db0d402dc50a0595b64e6c32ddb1cc48"
+    },
+    "jquery.nice-number": {
+        "version": "2.1.0",
+        "url": "https://registry.npmjs.org/jquery.nice-number/-/jquery.nice-number-2.1.0.tgz",
+        "checksum": "d94bbe4f7c02292e67b8cde7639c077568bf326d43944ede7aae2345e14f825a"
+    },
+    "jquery.rateit": {
+        "version": "1.1.5",
+        "url": "https://github.com/gjunge/rateit.js/archive/refs/tags/1.1.5.zip",
+        "checksum": "d81cb697630e76b97380ece10492ba97479b7c5cfe4e2d92560b5c4110964e0a"
+    },
+    "jquery.select2": {
+        "version": "4.0.13",
+        "url": "https://github.com/select2/select2/archive/refs/tags/4.0.13.zip",
+        "checksum": "7a272777db224cbfe79b95df599c62827b880087a590e61dec880fe0cc4fd914"
+    },
+    "jquery.textcounter": {
+        "version": "0.9.1",
+        "url": "https://github.com/ractoon/jQuery-Text-Counter/archive/refs/tags/0.9.1.zip",
+        "checksum": "40270b7ccb1192f0c7466103b85cdf45eafac8e99961ab2631f38a63e7c09821"
+    },
+    "jquery.timepicker": {
+        "version": "1.14.0",
+        "url": "https://github.com/jonthornton/jquery-timepicker/archive/refs/tags/1.14.0.zip",
+        "checksum": "1eae3b326af653548466e316ad594ae8ad93586e670510b21ae6ffad243619ee"
+    },
+    "jszip": {
+        "version": "3.10.1",
+        "url": "https://registry.npmjs.org/jszip/-/jszip-3.10.1.tgz",
+        "checksum": "bd31e358bafc6fdb05e0006055d0f94e2d8c28a5dc391d0313f0ee8295b149c8"
+    },
+    "lodash": {
+        "version": "4.17.21",
+        "url": "https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz",
+        "checksum": "e5fedddcb8721fa23370333c9350c1272bf2859582add0c913cde46f0e2cb5ad"
+    },
+    "mapbox-gl": {
+        "version": "3.12.0",
+        "url": "https://registry.npmjs.org/mapbox-gl/-/mapbox-gl-3.12.0.tgz",
+        "checksum": "6e69f228318c68c4cdda9f82905232ad2392113df22cc2581b13315694f7116e"
+    },
+    "mapbox-gl-1.4.0": {
+        "version": "1.4.0",
+        "url": "https://registry.npmjs.org/mapbox-gl/-/mapbox-gl-1.4.0.tgz",
+        "checksum": "33c225980447af900a38c62ef581388f157a99fe5f6096e4f157d5854ce2d557"
+    },
+    "mapbox-gl-2.15.0": {
+        "version": "2.15.0",
+        "url": "https://registry.npmjs.org/mapbox-gl/-/mapbox-gl-2.15.0.tgz",
+        "checksum": "973373cb839740ac142024768b9b895605c7a69e22a66c9bcc8891ebca23be1e"
+    },
+    "mapbox-gl-draw": {
+        "version": "1.4.3",
+        "url": "https://registry.npmjs.org/@mapbox/mapbox-gl-draw/-/mapbox-gl-draw-1.4.3.tgz",
+        "checksum": "298d2ff7e126fec4dfa5e1bbe6f21141d4cc4561c85e1c4717c9e13ee9441c60"
+    },
+    "mapbox-gl-draw-0.18.0": {
+        "version": "0.18.0",
+        "url": "https://registry.npmjs.org/@mapbox/mapbox-gl-draw/-/mapbox-gl-draw-0.18.0.tgz",
+        "checksum": "8a9f4bcd3c94e4240c909494f0f752e4c8076ba88abdd5d873dc62228bf7d630"
+    },
+    "mapbox-gl-draw-1.0.9": {
+        "version": "1.0.9",
+        "url": "https://registry.npmjs.org/@mapbox/mapbox-gl-draw/-/mapbox-gl-draw-1.0.9.tgz",
+        "checksum": "ccd0b5ebaa24492d47430ea08d20eefae39b3fa5eb9eb737466ed41f9cc3906c"
+    },
+    "mapbox-gl-draw-rectangle-mode": {
+        "version": "1.0.3",
+        "url": "https://registry.npmjs.org/mapbox-gl-draw-rectangle-mode/-/mapbox-gl-draw-rectangle-mode-1.0.3.tgz",
+        "checksum": "c12f109cbca22f92d9fd1944f4f10f61aa63a953a900a297a393a734e1931c73"
+    },
+    "mapbox-gl-geocoder": {
+        "version": "2.3.0",
+        "url": "https://registry.npmjs.org/@mapbox/mapbox-gl-geocoder/-/mapbox-gl-geocoder-2.3.0.tgz",
+        "checksum": "44e6d7a1eba1c2bba71c49a448bad542210eb894773b75b5b0130698ad4b5f82"
+    },
+    "mark.js/jquery.mark.min.js": {
+        "version": "8.11.1",
+        "url": "https://raw.githubusercontent.com/julkue/mark.js/8.11.1/dist/jquery.mark.min.js",
+        "checksum": "e072ed8de5601f4788077699f662d817a13ca14e5c84d76353aa7aaeb5e997d5"
+    },
+    "masonry": {
+        "version": "4.2.2",
+        "url": "https://github.com/desandro/masonry/archive/refs/tags/v4.2.2.zip",
+        "checksum": "623c8a4626a3fa261ba85340cb1f7c5b726aa1e92b8e845a57a66a66143affa6"
+    },
+    "material-icons": {
+        "version": "1.13.14",
+        "url": "https://registry.npmjs.org/material-icons/-/material-icons-1.13.14.tgz",
+        "checksum": "08faf8e4a51effe68f5b6cbda84a0210a42c867a341fa348a17791329d33b8bb"
+    },
+    "materialize-css": {
+        "version": "1.0.0",
+        "url": "https://registry.npmjs.org/materialize-css/-/materialize-css-1.0.0.tgz",
+        "checksum": "ee116aba138e17fe913554e8ed1aa4ed97086810aa8d326c78252a6024510329"
+    },
+    "moment": {
+        "version": "2.30.1",
+        "url": "https://registry.npmjs.org/moment/-/moment-2.30.1.tgz",
+        "checksum": "f993b49c51919b880553da8707168cfe81b0cc5c9d40d46e32b015f134a3388e"
+    },
+    "ol": {
+        "version": "10.9.0",
+        "url": "https://registry.npmjs.org/ol/-/ol-10.9.0.tgz",
+        "checksum": "c4350912ba4f431ad91d43aca88ad7500f8c07d83625a0dd533e9e23eac0b701"
+    },
+    "papaparse": {
+        "version": "5.7.0",
+        "url": "https://registry.npmjs.org/papaparse/-/papaparse-5.7.0.tgz",
+        "checksum": "153d5dfb2c11f5761ed557e2c49aab53a1e54de7c1c528975c74b45ff0108eb1"
+    },
+    "pdf.js": {
+        "version": "5.4.149",
+        "url": "https://github.com/mozilla/pdf.js/releases/download/v5.4.149/pdfjs-5.4.149-dist.zip",
+        "checksum": "f2d4d8a53de9a074dcea1f20be244caf895523e7530f1658a8c8cfd79362071a"
+    },
+    "pdfmake": {
+        "version": "0.2.12",
+        "url": "https://registry.npmjs.org/pdfmake/-/pdfmake-0.2.12.tgz",
+        "checksum": "df5f747f645c1734ac5fa41c7f52ecf0572cbc4454fd8bd73aa9e49a83b01da7"
+    },
+    "pdfmake-0.1.36": {
+        "version": "0.1.36",
+        "url": "https://registry.npmjs.org/pdfmake/-/pdfmake-0.1.36.tgz",
+        "checksum": "fb01d7e28e27c3feab752c31c2c960ab371b970c50932ef26d905ba58ab31312"
+    },
+    "pdfmake-0.2.0-alpha.0/pdfmake.min.js": {
+        "version": "5c6ddca239d4d3c3c0e71a944f9646117069487e",
+        "url": "https://raw.githubusercontent.com/bpampuch/pdfmake/5c6ddca239d4d3c3c0e71a944f9646117069487e/build/pdfmake.min.js",
+        "checksum": "fb517273da27b38758e8eae852be0d55f6d9fcfbf01a4ee113d19211f095ab25"
+    },
+    "pdfmake-0.2.7": {
+        "version": "0.2.7",
+        "url": "https://registry.npmjs.org/pdfmake/-/pdfmake-0.2.7.tgz",
+        "checksum": "54e2fd7d942229692d6bcbf02d63e9f53c3b15ca1be7edb89df3dc8f2b43c5f8"
+    },
+    "popperjs": {
+        "version": "2.11.6",
+        "url": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.6.tgz",
+        "checksum": "6f8e676e80c39941911ba4c3cc02477fc1eb7f346c0368edc4870ad8c5439a74"
+    },
+    "popperjs-2.11.8": {
+        "version": "2.11.8",
+        "url": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
+        "checksum": "32f35243ecc5e3c2b37c52de25930077b673f8673e48d7fcf600e3e69c8428d9"
+    },
+    "progress-tracker": {
+        "version": "2.0.7",
+        "url": "https://github.com/NigelOToole/progress-tracker/archive/refs/tags/2.0.7.zip",
+        "checksum": "a96e0a9090788f1a15c614c6982060f08e159d5b0ff9bbdfaf4c230fa59ff490"
+    },
+    "screenfull": {
+        "version": "4.2.1",
+        "url": "https://registry.npmjs.org/screenfull/-/screenfull-4.2.1.tgz",
+        "checksum": "3b9e7145fe8094b358556289cc66b32d806014dfe13cf8c69dcc7a30b422c912"
+    },
+    "signature_pad": {
+        "version": "2.3.0",
+        "url": "https://github.com/szimek/signature_pad/archive/refs/tags/v2.3.0.zip",
+        "checksum": "cd7e16a32c9b9adefd1bf20e31db5740213116276254d89c67cdd9b61b8d148c"
+    },
+    "simple-statistics": {
+        "version": "7.12.1",
+        "url": "https://registry.npmjs.org/simple-statistics/-/simple-statistics-7.12.1.tgz",
+        "checksum": "8e766c74546504ec50a0c8dbc8b99847399cef857cfd854ace8bce4ae0f43cdc"
+    },
+    "slick": {
+        "version": "1.8.0",
+        "url": "https://github.com/kenwheeler/slick/archive/refs/tags/1.8.0.zip",
+        "checksum": "9d7aae971a65dd58511b9a1d706c1eddcf056cb448efd907be1c77cb6dc70547"
+    },
+    "spectrum": {
+        "version": "1.8.1",
+        "url": "https://github.com/bgrins/spectrum/archive/refs/tags/1.8.1.zip",
+        "checksum": "c751f999cc4c62c2d0eb095d36e6a27eb2454258622515e8e4f7a3dfb8b3d4cd"
+    },
+    "svg-pan-zoom": {
+        "version": "3.6.1",
+        "url": "https://github.com/ariutta/svg-pan-zoom/archive/refs/tags/3.6.1.zip",
+        "checksum": "f5811aa909ccc2f4c03453394896a9422f57bc9e49b09ab42bf771149fd9a3b3"
+    },
+    "tabby": {
+        "version": "12.0.3",
+        "url": "https://github.com/cferdinandi/tabby/archive/refs/tags/v12.0.3.zip",
+        "checksum": "02766f7025b7f3958e008fda6265931874a61fc5b88eab710cde4bd3dfa85969"
+    },
+    "tippyjs": {
+        "version": "6.3.7",
+        "url": "https://registry.npmjs.org/tippy.js/-/tippy.js-6.3.7.tgz",
+        "checksum": "9e6ca118daaa54cdaba2a67becd32d4eb2b5571686a9772a856aad89d31c640a"
+    },
+    "topojson-client": {
+        "version": "1.8.0",
+        "url": "https://registry.npmjs.org/topojson-client/-/topojson-client-1.8.0.tgz",
+        "checksum": "c08fd9035867e71f83415bd5e309b1f2a0c8cc477c8bc30a02022617bd9dcafe"
+    },
+    "turf": {
+        "version": "7.1.0",
+        "url": "https://registry.npmjs.org/@turf/turf/-/turf-7.1.0.tgz",
+        "checksum": "27e8a589527833aa88a8b3fc048a9c4024db8121d3ddede19a9adedbbb0e96fa"
+    },
+    "turf-5.1.6": {
+        "version": "5.1.6",
+        "url": "https://registry.npmjs.org/@turf/turf/-/turf-5.1.6.tgz",
+        "checksum": "a8551e19d2242e42cc22c6587ad6f038481c222fd7c727c9122cc82bc70b74dc"
+    },
+    "turf-7.0.0-alpha.2": {
+        "version": "7.0.0-alpha.2",
+        "url": "https://registry.npmjs.org/@turf/turf/-/turf-7.0.0-alpha.2.tgz",
+        "checksum": "711f35c78d3c22c98caed4f580061164a1368ad2ff3fb076d71992824dda38c8"
+    },
+    "underscore": {
+        "version": "1.13.8",
+        "url": "https://registry.npmjs.org/underscore/-/underscore-1.13.8.tgz",
+        "checksum": "aba91fdda58a445d83b799c63651d73080dacf8ad815554f2633689f226de147"
+    },
+    "wellknown": {
+        "version": "0.5.0",
+        "url": "https://registry.npmjs.org/wellknown/-/wellknown-0.5.0.tgz",
+        "checksum": "d83f88f5719ff5b44dbd60f14c80d33439dd32f5ac7380086761adb09370d4ed"
+    },
+    "wnumb": {
+        "version": "1.0.4",
+        "url": "https://registry.npmjs.org/wnumb/-/wnumb-1.0.4.tgz",
+        "checksum": "40c346017440b5366770ba412b39af433b64c7c5393a8c25e6ced2abfff6b8de"
+    }
+}
